@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['head', 'person']
+
+roboflow:
+  workspace: smartcane-fpb8l
+  project: custom-workflow-object-detection-9woi9
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/smartcane-fpb8l/custom-workflow-object-detection-9woi9/1

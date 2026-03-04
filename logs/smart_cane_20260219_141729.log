@@ -1,0 +1,92 @@
+2026-02-19 14:17:29,118 - utils - INFO - Starting Smart Cane System
+2026-02-19 14:17:29,193 - ObjectDetector - INFO - Loaded YOLO model: yolov8n.pt
+2026-02-19 14:17:29,193 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'table', 'door', 'car', 'bicycle', 'bottle', 'cup', 'bench', 'stairs']
+2026-02-19 14:17:29,193 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2026-02-19 14:17:29,194 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2026-02-19 14:17:29,254 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-19 14:17:29,254 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-02-19 14:17:29,421 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2026-02-19 14:17:42,384 - utils - INFO - Camera initialized: 640x480 @ 30fps
+2026-02-19 14:17:42,384 - utils - INFO - Smart Cane System running...
+2026-02-19 14:17:43,142 - AudioFeedback - INFO - Audio message: left middle, person, and right low, person
+2026-02-19 14:17:45,291 - AudioFeedback - INFO - Audio message: center middle, person, left low, person, and left middle, person
+2026-02-19 14:17:47,395 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:17:49,408 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:17:51,508 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:17:53,665 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:17:55,821 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:17:57,950 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:00,153 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:02,192 - AudioFeedback - INFO - Audio message: center middle, person, right middle, person, and left middle, person
+2026-02-19 14:18:04,235 - AudioFeedback - INFO - Audio message: right low, person, left middle, person, and left middle, person
+2026-02-19 14:18:06,318 - AudioFeedback - INFO - Audio message: center low, person, and left middle, person
+2026-02-19 14:18:08,336 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and right low, person
+2026-02-19 14:18:10,388 - AudioFeedback - INFO - Audio message: center middle, person, right middle, person, and center low, person
+2026-02-19 14:18:12,522 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:14,607 - AudioFeedback - INFO - Audio message: right low, person, and center middle, person
+2026-02-19 14:18:16,670 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:18:18,682 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:20,745 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:22,752 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:24,806 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:26,876 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:18:28,924 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:18:30,933 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:32,994 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:35,040 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:37,194 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:39,228 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:41,273 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:43,296 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:45,345 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:18:47,387 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:18:49,480 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:18:51,523 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:53,624 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:18:55,684 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:18:57,744 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:18:59,800 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:01,923 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:19:04,024 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:06,147 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:08,178 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:10,298 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:12,358 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:14,491 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:16,571 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:18,681 - AudioFeedback - INFO - Audio message: right middle, person, center low, person, and left middle, person
+2026-02-19 14:19:20,767 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:22,858 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:24,935 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:27,042 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:29,133 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:31,209 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:33,330 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:35,384 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:37,394 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:19:39,536 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:41,630 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:43,734 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:45,856 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:47,933 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:50,033 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:52,134 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:54,270 - AudioFeedback - INFO - Audio message: right low, person, center low, person, and left middle, person
+2026-02-19 14:19:56,410 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:19:58,542 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:00,558 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:02,661 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:04,797 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:06,928 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:09,003 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:11,151 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:13,242 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:15,339 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:17,461 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:19,472 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:21,581 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:23,736 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:25,842 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:27,920 - AudioFeedback - INFO - Audio message: right low, person, and center low, person
+2026-02-19 14:20:29,973 - AudioFeedback - INFO - Audio message: right middle, person, and center low, person
+2026-02-19 14:20:31,756 - utils - INFO - Cleaning up...

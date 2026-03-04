@@ -1,0 +1,44 @@
+2026-02-12 11:36:44,153 - utils - INFO - Starting Smart Cane System
+2026-02-12 11:36:44,548 - ObjectDetector - INFO - Loaded YOLO model: yolo11n.pt
+2026-02-12 11:36:44,549 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'dining table', 'toilet', 'car', 'bicycle', 'bottle', 'cup', 'motorcycle', 'traffic light']
+2026-02-12 11:36:44,549 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2026-02-12 11:36:44,550 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2026-02-12 11:36:44,860 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-12 11:36:44,862 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-02-12 11:36:46,148 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2026-02-12 11:37:02,639 - utils - INFO - Camera initialized: 640x480
+2026-02-12 11:37:02,639 - utils - INFO - Smart Cane System running...
+2026-02-12 11:37:03,751 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:37:06,038 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:37:08,107 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:37:10,227 - AudioFeedback - INFO - Audio message: right middle, person, left middle, person, and center low, bottle
+2026-02-12 11:37:12,314 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and left low, bottle
+2026-02-12 11:37:14,340 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and center low, bottle
+2026-02-12 11:37:16,361 - AudioFeedback - INFO - Audio message: right high, person, left middle, person, and left middle, bottle
+2026-02-12 11:37:18,492 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right middle, bottle
+2026-02-12 11:37:20,527 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2026-02-12 11:37:22,636 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2026-02-12 11:37:24,658 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2026-02-12 11:37:26,669 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2026-02-12 11:37:28,837 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, person
+2026-02-12 11:37:30,993 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2026-02-12 11:37:33,066 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and left high, person
+2026-02-12 11:37:35,212 - AudioFeedback - INFO - Audio message: left middle, person, right low, person, and left middle, person
+2026-02-12 11:37:37,327 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, person
+2026-02-12 11:37:39,481 - AudioFeedback - INFO - Audio message: left middle, person, center middle, person, and right middle, person
+2026-02-12 11:37:41,638 - AudioFeedback - INFO - Audio message: left middle, person, and center low, person
+2026-02-12 11:37:43,751 - AudioFeedback - INFO - Audio message: left middle, person, center low, person, and right low, person
+2026-02-12 11:37:45,913 - AudioFeedback - INFO - Audio message: left middle, person, left low, person, and right low, person
+2026-02-12 11:37:48,080 - AudioFeedback - INFO - Audio message: left middle, person, left low, person, and right low, person
+2026-02-12 11:37:50,175 - AudioFeedback - INFO - Audio message: left middle, person, left low, person, and right low, person
+2026-02-12 11:37:52,255 - AudioFeedback - INFO - Audio message: left middle, person, left low, person, and right low, person
+2026-02-12 11:37:54,320 - AudioFeedback - INFO - Audio message: left middle, person, and center low, person
+2026-02-12 11:37:56,431 - AudioFeedback - INFO - Audio message: center middle, person, and right low, person
+2026-02-12 11:37:58,593 - AudioFeedback - INFO - Audio message: left low, person
+2026-02-12 11:38:00,663 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:38:02,666 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:38:04,684 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:38:06,859 - AudioFeedback - INFO - Audio message: center low, person
+2026-02-12 11:38:08,942 - AudioFeedback - INFO - Audio message: center middle, person
+2026-02-12 11:38:10,955 - AudioFeedback - INFO - Audio message: center middle, person
+2026-02-12 11:38:12,232 - utils - INFO - Cleaning up...

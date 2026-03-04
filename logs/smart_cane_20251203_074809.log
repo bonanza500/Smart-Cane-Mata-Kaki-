@@ -1,0 +1,117 @@
+2025-12-03 07:48:09,906 - utils - INFO - Starting Smart Cane System
+2025-12-03 07:48:10,099 - ObjectDetector - INFO - Loaded YOLO model: yolo11n.pt
+2025-12-03 07:48:10,100 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'dining table', 'toilet', 'car', 'bicycle', 'bottle', 'cup', 'motorcycle', 'traffic light']
+2025-12-03 07:48:10,101 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-12-03 07:48:10,103 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-12-03 07:48:10,256 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-12-03 07:48:10,257 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-12-03 07:48:10,659 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-12-03 07:48:26,012 - utils - INFO - Camera initialized: 640x480
+2025-12-03 07:48:26,012 - utils - INFO - Smart Cane System running...
+2025-12-03 07:48:26,821 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:48:28,924 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:30,940 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:32,996 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:34,998 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:37,078 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:39,273 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:41,351 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:43,540 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:48:45,632 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:48:48,109 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:48:50,270 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:48:52,541 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:48:54,673 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:48:56,784 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:48:58,851 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right middle, bicycle
+2025-12-03 07:49:00,852 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:49:02,878 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:04,992 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:07,106 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:09,178 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:11,378 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:13,545 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:15,557 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:17,634 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:19,739 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:21,835 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:23,910 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:25,981 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:28,137 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:49:30,691 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:32,717 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:34,728 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:36,870 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:49:38,940 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:49:41,085 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:43,173 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:49:45,236 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:47,902 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:50,035 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:52,087 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:54,095 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:49:56,111 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:49:58,220 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:50:00,223 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:50:02,348 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:04,383 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:50:06,538 - AudioFeedback - INFO - Audio message: right middle, bicycle
+2025-12-03 07:50:08,704 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, bicycle
+2025-12-03 07:50:10,760 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:12,787 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:14,917 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, person
+2025-12-03 07:50:16,990 - AudioFeedback - INFO - Audio message: left middle, person, left middle, person, and right middle, bicycle
+2025-12-03 07:50:19,050 - AudioFeedback - INFO - Audio message: left middle, person, and center middle, person
+2025-12-03 07:50:21,110 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right low, chair
+2025-12-03 07:50:23,313 - AudioFeedback - INFO - Audio message: right middle, person, and left middle, person
+2025-12-03 07:50:25,520 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-03 07:50:27,562 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:29,712 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:31,860 - AudioFeedback - INFO - Audio message: left middle, person, and right low, chair
+2025-12-03 07:50:33,933 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:35,961 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:38,106 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:40,275 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-03 07:50:42,356 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:44,562 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:46,788 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:50:48,936 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right low, chair
+2025-12-03 07:50:51,077 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:53,210 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:55,246 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:50:57,286 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:50:59,353 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:01,764 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:03,786 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:05,970 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:08,011 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:51:10,029 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:12,170 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:14,325 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:16,520 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:51:18,677 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:51:20,773 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:51:22,871 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:51:25,057 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:51:27,185 - AudioFeedback - INFO - Audio message: left low, person
+2025-12-03 07:51:29,287 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:31,394 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:33,517 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:35,600 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:37,633 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:39,762 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:41,966 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:44,130 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:46,309 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:48,403 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:51:50,555 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:52,714 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:54,722 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:56,809 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:51:58,824 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:52:00,979 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:52:03,103 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:52:05,215 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:52:07,225 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:52:09,282 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:52:10,770 - utils - INFO - Cleaning up...

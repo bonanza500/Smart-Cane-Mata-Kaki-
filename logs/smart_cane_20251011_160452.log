@@ -1,0 +1,34 @@
+2025-10-11 16:04:52,491 - utils - INFO - Starting Smart Cane System
+2025-10-11 16:04:52,592 - ObjectDetector - INFO - Loaded YOLO model: yolov8n.pt
+2025-10-11 16:04:52,592 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'table', 'door', 'car', 'bicycle', 'bottle', 'cup', 'bench', 'stairs']
+2025-10-11 16:04:52,592 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-10-11 16:04:52,592 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-10-11 16:04:52,820 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\branb\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-10-11 16:04:52,825 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\branb\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-10-11 16:04:53,380 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-10-11 16:04:57,590 - utils - INFO - Camera initialized: 640x480 @ 30fps
+2025-10-11 16:04:57,590 - utils - INFO - Smart Cane System running...
+2025-10-11 16:05:00,318 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:02,367 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:06,016 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:08,052 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:10,057 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:12,110 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:14,134 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:16,186 - AudioFeedback - INFO - Audio message: center middle, person
+2025-10-11 16:05:18,192 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:20,215 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:22,229 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:24,279 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:26,299 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:28,301 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:30,305 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:32,321 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:34,324 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:36,363 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:38,384 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:40,413 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:42,429 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:44,436 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:46,473 - AudioFeedback - INFO - Audio message: center low, person
+2025-10-11 16:05:48,481 - AudioFeedback - INFO - Audio message: center low, person

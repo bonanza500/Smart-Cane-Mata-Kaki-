@@ -1,0 +1,35 @@
+# Smart Cane Configuration
+model:
+  yolo_model: "yolov8n.pt"
+  confidence_threshold: 0.5
+  device: "cpu"  # or "cuda" if GPU available
+
+camera:
+  width: 640
+  height: 480
+  fps: 30
+  source: 0  # 0 for webcam, or video file path
+
+spatial:
+  horizontal_zones: 3  # left, center, right
+  vertical_zones: 3    # high, middle, low
+  
+audio:
+  engine: "pyttsx3"  # or "gtts"
+  rate: 150
+  volume: 0.8
+  cache_enabled: true
+  max_objects: 3
+  announcement_interval: 2.0
+
+target_objects:
+  - "person"
+  - "chair"
+  - "table"
+  - "door"
+  - "car"
+  - "bicycle"
+  - "bottle"
+  - "cup"
+  - "bench"
+  - "stairs"

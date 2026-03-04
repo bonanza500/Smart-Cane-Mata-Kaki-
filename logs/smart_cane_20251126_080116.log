@@ -1,0 +1,44 @@
+2025-11-26 08:01:16,729 - utils - INFO - Starting Smart Cane System
+2025-11-26 08:01:16,778 - ObjectDetector - INFO - Loaded YOLO model: yolo12n.pt
+2025-11-26 08:01:16,781 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'table', 'door', 'car', 'bicycle', 'bottle', 'cup', 'bench', 'stairs']
+2025-11-26 08:01:16,781 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-11-26 08:01:16,781 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-11-26 08:01:16,814 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\branb\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-26 08:01:16,844 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\branb\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-11-26 08:01:16,934 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-11-26 08:01:20,080 - utils - INFO - Camera initialized: 640x480
+2025-11-26 08:01:20,080 - utils - INFO - Smart Cane System running...
+2025-11-26 08:01:22,690 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:24,752 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:26,768 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:28,838 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:30,893 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:32,930 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:01:35,011 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:01:37,020 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:01:39,373 - AudioFeedback - INFO - Audio message: center middle, chair
+2025-11-26 08:01:41,416 - AudioFeedback - INFO - Audio message: center middle, chair, and center low, chair
+2025-11-26 08:01:43,454 - AudioFeedback - INFO - Audio message: center middle, chair, and center low, chair
+2025-11-26 08:01:45,471 - AudioFeedback - INFO - Audio message: center middle, chair
+2025-11-26 08:01:47,539 - AudioFeedback - INFO - Audio message: right middle, person, and center low, chair
+2025-11-26 08:01:49,570 - AudioFeedback - INFO - Audio message: center low, chair, and right middle, cup
+2025-11-26 08:01:51,597 - AudioFeedback - INFO - Audio message: center low, chair, and right middle, cup
+2025-11-26 08:01:53,598 - AudioFeedback - INFO - Audio message: center low, chair, and right middle, cup
+2025-11-26 08:01:55,652 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:01:57,665 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:01:59,676 - AudioFeedback - INFO - Audio message: center low, chair, and right middle, cup
+2025-11-26 08:02:01,728 - AudioFeedback - INFO - Audio message: center low, chair, and right middle, cup
+2025-11-26 08:02:03,752 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:05,783 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:07,837 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:09,848 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:11,883 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:13,934 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:15,986 - AudioFeedback - INFO - Audio message: center low, chair
+2025-11-26 08:02:18,022 - AudioFeedback - INFO - Audio message: right middle, person
+2025-11-26 08:02:20,028 - AudioFeedback - INFO - Audio message: right middle, person
+2025-11-26 08:02:22,047 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:02:24,092 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:02:26,105 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:02:28,160 - AudioFeedback - INFO - Audio message: center middle, person
+2025-11-26 08:02:29,503 - utils - INFO - Cleaning up...

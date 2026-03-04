@@ -1,0 +1,123 @@
+2025-12-17 11:44:16,068 - utils - INFO - Starting Smart Cane System
+2025-12-17 11:44:16,301 - ObjectDetector - INFO - Loaded YOLO model: yolo11n.pt
+2025-12-17 11:44:16,301 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'dining table', 'toilet', 'car', 'bicycle', 'bottle', 'cup', 'motorcycle', 'traffic light']
+2025-12-17 11:44:16,301 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-12-17 11:44:16,301 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-12-17 11:44:16,444 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-12-17 11:44:16,444 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-12-17 11:44:16,903 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-12-17 11:44:28,392 - utils - INFO - Camera initialized: 640x480
+2025-12-17 11:44:28,407 - utils - INFO - Smart Cane System running...
+2025-12-17 11:44:30,462 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-17 11:44:32,516 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:44:34,610 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, person
+2025-12-17 11:44:36,727 - AudioFeedback - INFO - Audio message: right middle, person, and left middle, person
+2025-12-17 11:44:38,868 - AudioFeedback - INFO - Audio message: left middle, person, and right middle, person
+2025-12-17 11:44:40,997 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:44:43,128 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:44:45,240 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:44:47,302 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:44:49,629 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:44:51,738 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and left high, person
+2025-12-17 11:44:53,807 - AudioFeedback - INFO - Audio message: right middle, person, left middle, person, and center middle, person
+2025-12-17 11:44:56,410 - AudioFeedback - INFO - Audio message: center high, bottle
+2025-12-17 11:44:58,651 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:45:01,168 - AudioFeedback - INFO - Audio message: right high, person
+2025-12-17 11:45:03,243 - AudioFeedback - INFO - Audio message: right middle, person, and right high, person
+2025-12-17 11:45:05,443 - AudioFeedback - INFO - Audio message: right high, person
+2025-12-17 11:45:07,549 - AudioFeedback - INFO - Audio message: left middle, person, left middle, person, and left high, person
+2025-12-17 11:45:09,564 - AudioFeedback - INFO - Audio message: left high, person, center high, person, and right high, person
+2025-12-17 11:45:11,568 - AudioFeedback - INFO - Audio message: left middle, person, center high, person, and center high, person
+2025-12-17 11:45:13,755 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and center high, person
+2025-12-17 11:45:16,084 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:45:18,134 - AudioFeedback - INFO - Audio message: left middle, person, center high, person, and center high, person
+2025-12-17 11:45:20,171 - AudioFeedback - INFO - Audio message: left low, person, left middle, person, and center middle, person
+2025-12-17 11:45:22,269 - AudioFeedback - INFO - Audio message: right middle, bottle, and center middle, bottle
+2025-12-17 11:45:24,573 - AudioFeedback - INFO - Audio message: left high, person, center middle, bottle, and right low, bottle
+2025-12-17 11:45:29,105 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:45:31,110 - AudioFeedback - INFO - Audio message: right middle, person, center high, person, and center high, person
+2025-12-17 11:45:33,277 - AudioFeedback - INFO - Audio message: center high, person, right high, person, and center high, person
+2025-12-17 11:45:43,699 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:45:45,721 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right high, person
+2025-12-17 11:45:47,873 - AudioFeedback - INFO - Audio message: left middle, person, center high, person, and center high, person
+2025-12-17 11:45:49,901 - AudioFeedback - INFO - Audio message: right high, person, right high, person, and right high, person
+2025-12-17 11:45:52,066 - AudioFeedback - INFO - Audio message: right high, person, right high, person, and right middle, person
+2025-12-17 11:45:54,106 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:45:56,192 - AudioFeedback - INFO - Audio message: right high, person, right high, person, and right middle, person
+2025-12-17 11:45:58,280 - AudioFeedback - INFO - Audio message: right high, person, right high, person, and right high, person
+2025-12-17 11:46:00,293 - AudioFeedback - INFO - Audio message: right high, person
+2025-12-17 11:46:02,425 - AudioFeedback - INFO - Audio message: right high, person
+2025-12-17 11:46:04,433 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:46:06,477 - AudioFeedback - INFO - Audio message: right high, person, right high, person, and right middle, person
+2025-12-17 11:46:08,785 - AudioFeedback - INFO - Audio message: center high, person
+2025-12-17 11:46:12,234 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:46:14,283 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:46:16,373 - AudioFeedback - INFO - Audio message: left high, person, and left high, person
+2025-12-17 11:46:18,439 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:46:20,634 - AudioFeedback - INFO - Audio message: right middle, person
+2025-12-17 11:46:22,733 - AudioFeedback - INFO - Audio message: left middle, person, center middle, person, and left middle, person
+2025-12-17 11:46:24,801 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and center middle, person
+2025-12-17 11:46:26,867 - AudioFeedback - INFO - Audio message: left middle, person, and center high, person
+2025-12-17 11:46:29,019 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:46:31,058 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:46:33,067 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:46:35,182 - AudioFeedback - INFO - Audio message: center middle, person, center high, person, and right middle, person
+2025-12-17 11:46:37,316 - AudioFeedback - INFO - Audio message: left middle, person, and center high, person
+2025-12-17 11:46:39,371 - AudioFeedback - INFO - Audio message: left middle, person, center high, person, and left high, person
+2025-12-17 11:46:41,528 - AudioFeedback - INFO - Audio message: left middle, person, center high, person, and center high, person
+2025-12-17 11:46:44,439 - AudioFeedback - INFO - Audio message: left middle, person, and center high, person
+2025-12-17 11:46:46,474 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:46:48,537 - AudioFeedback - INFO - Audio message: right middle, person, and left middle, person
+2025-12-17 11:46:50,633 - AudioFeedback - INFO - Audio message: right middle, person, and left middle, person
+2025-12-17 11:46:52,659 - AudioFeedback - INFO - Audio message: right middle, person, left middle, person, and center high, person
+2025-12-17 11:46:54,683 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:46:56,784 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:46:58,909 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:47:00,949 - AudioFeedback - INFO - Audio message: center middle, person, and center high, person
+2025-12-17 11:47:03,067 - AudioFeedback - INFO - Audio message: center middle, person, right middle, person, and center high, person
+2025-12-17 11:47:05,168 - AudioFeedback - INFO - Audio message: center middle, person, and right middle, person
+2025-12-17 11:47:07,261 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:47:09,296 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-17 11:47:11,337 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-17 11:47:13,346 - AudioFeedback - INFO - Audio message: left middle, person, and center high, person
+2025-12-17 11:47:15,479 - AudioFeedback - INFO - Audio message: left middle, person, and left middle, person
+2025-12-17 11:47:17,649 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and center high, person
+2025-12-17 11:47:19,764 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and center high, person
+2025-12-17 11:47:21,832 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:47:23,921 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:47:26,048 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:47:28,204 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:47:30,343 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:47:33,321 - AudioFeedback - INFO - Audio message: right middle, person, center high, person, and center high, person
+2025-12-17 11:47:35,445 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:47:37,586 - AudioFeedback - INFO - Audio message: center high, person, center high, person, and left high, person
+2025-12-17 11:47:39,734 - AudioFeedback - INFO - Audio message: center high, person, left high, person, and left high, person
+2025-12-17 11:47:43,285 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:47:45,792 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:47:49,070 - AudioFeedback - INFO - Audio message: right high, person
+2025-12-17 11:47:51,085 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:47:53,186 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:47:55,203 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:47:57,337 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:47:59,484 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:48:01,594 - AudioFeedback - INFO - Audio message: center high, person, and center high, person
+2025-12-17 11:48:03,621 - AudioFeedback - INFO - Audio message: left high, person, center high, person, and center high, person
+2025-12-17 11:48:05,707 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and right high, person
+2025-12-17 11:48:07,810 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:48:09,836 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:48:11,868 - AudioFeedback - INFO - Audio message: center high, person
+2025-12-17 11:48:13,955 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-17 11:48:15,999 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:48:18,158 - AudioFeedback - INFO - Audio message: center middle, person, left middle, person, and right high, person
+2025-12-17 11:48:20,214 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:48:22,347 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-17 11:48:24,477 - AudioFeedback - INFO - Audio message: center middle, person, and left middle, person
+2025-12-17 11:48:26,553 - AudioFeedback - INFO - Audio message: left middle, person, and right high, person
+2025-12-17 11:48:28,560 - AudioFeedback - INFO - Audio message: left middle, person, right high, person, and left high, person
+2025-12-17 11:48:30,644 - AudioFeedback - INFO - Audio message: center high, person, and left high, person
+2025-12-17 11:48:32,693 - AudioFeedback - INFO - Audio message: center high, person, center high, person, and left high, person
+2025-12-17 11:48:34,837 - AudioFeedback - INFO - Audio message: left high, person, and left high, person
+2025-12-17 11:48:36,912 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:48:39,045 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:48:41,241 - AudioFeedback - INFO - Audio message: left high, person
+2025-12-17 11:48:41,917 - utils - INFO - Cleaning up...

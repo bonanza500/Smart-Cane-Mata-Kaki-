@@ -1,0 +1,47 @@
+2025-12-03 07:45:35,122 - utils - INFO - Starting Smart Cane System
+2025-12-03 07:45:35,320 - ObjectDetector - INFO - Loaded YOLO model: yolo11n.pt
+2025-12-03 07:45:35,320 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'dining table', 'toilet', 'car', 'bicycle', 'bottle', 'cup', 'motorcycle', 'traffic light']
+2025-12-03 07:45:35,321 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-12-03 07:45:35,321 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-12-03 07:45:35,469 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-12-03 07:45:35,470 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-12-03 07:45:35,947 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-12-03 07:45:47,939 - utils - INFO - Camera initialized: 640x480
+2025-12-03 07:45:47,939 - utils - INFO - Smart Cane System running...
+2025-12-03 07:45:49,176 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:45:51,285 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:45:53,379 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:45:55,472 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:45:57,556 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:45:59,656 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:46:01,706 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:46:04,511 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:46:06,751 - AudioFeedback - INFO - Audio message: center low, motorcycle
+2025-12-03 07:46:09,872 - AudioFeedback - INFO - Audio message: right low, person, and center low, motorcycle
+2025-12-03 07:46:11,905 - AudioFeedback - INFO - Audio message: center middle, motorcycle
+2025-12-03 07:46:14,258 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:16,310 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:18,453 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:20,701 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:22,836 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:25,361 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:27,651 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:46:29,682 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-03 07:46:31,728 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:34,527 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:46:36,596 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:46:38,635 - AudioFeedback - INFO - Audio message: left middle, person
+2025-12-03 07:46:40,787 - AudioFeedback - INFO - Audio message: left middle, person, right low, motorcycle, and right low, motorcycle
+2025-12-03 07:46:42,875 - AudioFeedback - INFO - Audio message: left middle, person, center low, motorcycle, and right low, motorcycle
+2025-12-03 07:46:44,973 - AudioFeedback - INFO - Audio message: left middle, person, and right low, motorcycle
+2025-12-03 07:46:47,103 - AudioFeedback - INFO - Audio message: left middle, person, and right low, motorcycle
+2025-12-03 07:46:49,592 - AudioFeedback - INFO - Audio message: left middle, person, right low, motorcycle, and right low, motorcycle
+2025-12-03 07:46:51,759 - AudioFeedback - INFO - Audio message: left middle, person, and center low, motorcycle
+2025-12-03 07:46:53,916 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:55,933 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:46:58,160 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:47:00,201 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:47:02,737 - AudioFeedback - INFO - Audio message: right low, person
+2025-12-03 07:47:04,768 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:47:06,817 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-03 07:47:07,076 - utils - INFO - Cleaning up...

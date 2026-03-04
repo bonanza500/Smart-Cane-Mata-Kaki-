@@ -1,0 +1,17 @@
+2025-12-04 19:25:36,971 - utils - INFO - Starting Smart Cane System
+2025-12-04 19:25:37,432 - ObjectDetector - INFO - Loaded YOLO model: yolo11n.pt
+2025-12-04 19:25:37,434 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'dining table', 'toilet', 'car', 'bicycle', 'bottle', 'cup', 'motorcycle', 'traffic light']
+2025-12-04 19:25:37,435 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-12-04 19:25:37,437 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-12-04 19:25:37,688 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\wahyu\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-12-04 19:25:37,689 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\wahyu\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-12-04 19:25:38,305 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-12-04 19:25:55,294 - utils - INFO - Camera initialized: 640x480
+2025-12-04 19:25:55,295 - utils - INFO - Smart Cane System running...
+2025-12-04 19:25:56,307 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-04 19:25:58,323 - AudioFeedback - INFO - Audio message: center low, person
+2025-12-04 19:26:00,386 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-04 19:26:02,470 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-04 19:26:04,493 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-04 19:26:06,539 - AudioFeedback - INFO - Audio message: center middle, person
+2025-12-04 19:26:07,698 - utils - INFO - Cleaning up...

@@ -1,0 +1,12 @@
+2025-10-22 10:31:02,868 - utils - INFO - Starting Smart Cane System
+2025-10-22 10:31:02,970 - ObjectDetector - INFO - Loaded YOLO model: yolov8n.pt
+2025-10-22 10:31:02,970 - ObjectDetector - INFO - Target classes: ['person', 'chair', 'table', 'door', 'car', 'bicycle', 'bottle', 'cup', 'bench', 'stairs']
+2025-10-22 10:31:02,970 - SpatialAnalyzer - INFO - Horizontal zones: {'left': (0, 213), 'center': (213, 426), 'right': (426, 640)}
+2025-10-22 10:31:02,970 - SpatialAnalyzer - INFO - Vertical zones: {'high': (0, 160), 'middle': (160, 320), 'low': (320, 480)}
+2025-10-22 10:31:03,178 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\branb\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-10-22 10:31:03,178 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\branb\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2025-10-22 10:31:03,468 - AudioFeedback - INFO - Audio engine initialized: pyttsx3
+2025-10-22 10:31:07,568 - utils - INFO - Camera initialized: 640x480
+2025-10-22 10:31:07,568 - utils - INFO - Smart Cane System running...
+2025-10-22 10:31:17,588 - utils - ERROR - Failed to capture frame
+2025-10-22 10:31:17,588 - utils - INFO - Cleaning up...
